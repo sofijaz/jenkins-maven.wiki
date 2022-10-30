@@ -20,7 +20,7 @@
 `java -Dserver.port=8081 -jar target/spring-petclinic-2.3.1.BUILD-SNAPSHOT.jar`
 _-Dserver.port=8081 is added because you already userd port 8080 and you need to change it to some other port_
 
-### **Jenkins**:
+### **Jenkins**
 * if builds are successful you can then try doing that with Jenkins (when you build a job you need to be careful if the name of main branch is main or master!!!):
 
 * create a freestyle project
